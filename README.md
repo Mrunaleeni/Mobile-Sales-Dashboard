@@ -28,7 +28,7 @@ This project turns raw mobile phone sales transactions into a single, easy-to-re
 
 ## 🗂️ Dataset
 
-**File:** [`data/Mobile_Sales_Data.xlsx`](data/Mobile_Sales_Data.xlsx)
+**File:** [`data/Mobile_Sales_Data.xlsx`](Mobile Sales Data.xlsx)
 
 - **Records:** 3,835 transactions
 - **Period covered:** October 2021 to October 2024
