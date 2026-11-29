@@ -2,7 +2,7 @@
 
 An interactive Power BI dashboard that analyzes mobile phone sales across India by city, brand, model, payment method, customer ratings, and time period.
 
-![Dashboard Preview](images/dashboard.png)
+![Dashboard Preview](dashboard.png)
 
 ---
 
